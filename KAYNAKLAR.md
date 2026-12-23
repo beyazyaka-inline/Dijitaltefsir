@@ -43,3 +43,19 @@ Uygulama tefsiri önce buradan indirir; burası açılamazsa otomatik olarak as�
 | somali_yacoub | Abdullah Hasan Jacob (Somalice) | uygulama içi dosya |
 
 Eserlerin hakları sahiplerine aittir.
+
+# Mushaf sayfaları (`mushaf/<klasör>/<sayfa>`)
+
+Uygulamadaki indirilebilir mushafların sayfa resimleri. Resimler asıl kaynakla **bayt bayt aynıdır**; yalnızca dosya adları
+sayfa numarasına çevrildi. 23 Aralık 2026'da alındı.
+
+| Klasör | Baskı | Sayfa | Alındığı kaynak (sürüm) |
+|---|---|---|---|
+| medina_2k | Medine tecvidli, 2560p | 604 | github.com/jahedev/tajweed-quran-pages `1f8a59b8b1` (asıl kaynak: easyquran.com) |
+| kfgqpc | Kral Fehd Mushaf Basım Kompleksi, Hafs | 604 | github.com/QuranHub/quran-pages-images `9661ebcedf` (`kfgqpc/hafs-wasat`) |
+| warsh | Kral Fehd Mushaf Basım Kompleksi, Verş | 604 | github.com/QuranHub/quran-pages-images `9661ebcedf` (`kfgqpc/warsh`) |
+| indopak | Kral Fehd Mushaf Basım Kompleksi, Hint-Pak 15 satır | 610 | github.com/1uc1d23/IndoPak-15-Line-Naskh-Mushaf-Page-Images `a93e894722` |
+| indonesia | Endonezya Din İşleri Bakanlığı (Kemenag) | 604 | github.com/aghidayat/quran-halaman-kemenag `c16e667250` |
+
+`indopak` klasöründe kapaklar ve sondaki ek sayfalar yoktur: `1.jpg` Fâtiha, `610.jpg` Felak ve Nâs'tır
+(kaynaktaki dosya numarası = buradaki numara + 5, baskının üzerinde yazan numara = buradaki numara + 1).
