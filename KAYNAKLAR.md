@@ -46,8 +46,8 @@ Eserlerin hakları sahiplerine aittir.
 
 # Mushaf sayfaları (`mushaf/<klasör>/<sayfa>`)
 
-Uygulamadaki indirilebilir mushafların sayfa resimleri. Resimler asıl kaynakla **bayt bayt aynıdır**; yalnızca dosya adları
-sayfa numarasına çevrildi. 23 Aralık 2026'da alındı.
+Uygulamadaki indirilebilir mushafların sayfa resimleri. `diyanet_hd` dışındaki resimler asıl kaynakla
+**bayt bayt aynıdır**; yalnızca dosya adları sayfa numarasına çevrildi. 23 Aralık 2026'da alındı.
 
 | Klasör | Baskı | Sayfa | Alındığı kaynak (sürüm) |
 |---|---|---|---|
@@ -56,6 +56,11 @@ sayfa numarasına çevrildi. 23 Aralık 2026'da alındı.
 | warsh | Kral Fehd Mushaf Basım Kompleksi, Verş | 604 | github.com/QuranHub/quran-pages-images `9661ebcedf` (`kfgqpc/warsh`) |
 | indopak | Kral Fehd Mushaf Basım Kompleksi, Hint-Pak 15 satır | 610 | github.com/1uc1d23/IndoPak-15-Line-Naskh-Mushaf-Page-Images `a93e894722` |
 | indonesia | Endonezya Din İşleri Bakanlığı (Kemenag) | 604 | github.com/aghidayat/quran-halaman-kemenag `c16e667250` |
+| diyanet_hd | Diyanet İşleri Başkanlığı, Rahle Boy, bilgisayar hatlı, 5. baskı (2018) | 605 | kuran.diyanet.gov.tr/kuran.pdf (aşağıdaki nota bakın) |
 
 `indopak` klasöründe kapaklar ve sondaki ek sayfalar yoktur: `1.jpg` Fâtiha, `610.jpg` Felak ve Nâs'tır
 (kaynaktaki dosya numarası = buradaki numara + 5, baskının üzerinde yazan numara = buradaki numara + 1).
+
+`diyanet_hd` klasörü Diyanet'in PDF'inden üretildi (26 Aralık 2026): PDF'in 2–606. sayfaları `1.webp`–`605.webp` oldu, boş kenarlar
+kırpıldı, yazıya ve kenardaki cüz, hizb, secde işaretlerine dokunulmadı. `1.webp` Fâtiha, `605.webp` İhlâs, Felak ve Nâs'tır;
+baskının üzerinde yazan numara = buradaki numara - 1. PDF'in SHA-256 özeti: `fa88e87198fa9cadee797cd3ac1d3d41e4c4c7776d97b4fee02c32e0a14cb0f7`.
