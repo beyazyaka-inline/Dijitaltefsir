@@ -64,3 +64,18 @@ Uygulamadaki indirilebilir mushafların sayfa resimleri. `diyanet_hd` dışında
 `diyanet_hd` klasörü Diyanet'in PDF'inden üretildi (26 Aralık 2026): PDF'in 2–606. sayfaları `1.webp`–`605.webp` oldu, boş kenarlar
 kırpıldı, yazıya ve kenardaki cüz, hizb, secde işaretlerine dokunulmadı. `1.webp` Fâtiha, `605.webp` İhlâs, Felak ve Nâs'tır;
 baskının üzerinde yazan numara = buradaki numara - 1. PDF'in SHA-256 özeti: `fa88e87198fa9cadee797cd3ac1d3d41e4c4c7776d97b4fee02c32e0a14cb0f7`.
+
+# Kelime kelime meal (`kelime_meali/<dil>.json.gz`)
+
+Her dosyada 114 surenin ayet ayet, kelime kelime anlamı vardır. Anlamlar kaynaktan alındı; çevrilmedi, eklenmedi.
+Boş hücre, kaynağın o kelimeye ayrı bir anlam vermediğini gösterir (çoğu yanındaki kelimeyle birlikte çevrilmiştir).
+
+| Dosya | Eser | Kelime | Alındığı kaynak ve şart |
+|---|---|---|---|
+| fr | Dr. Usama Nonnenmacher (Fransızca) | 77.430 | github.com/DrUsamaN/CoranMot; değiştirmeden ve kaynak göstererek kullanılabilir. 28 Aralık 2026'da alındı |
+| ur | Urdu wbw translation, QUL (Tarteel, Inc. ve QUL'a katkıda bulunanlar; düzelti: Naveed Ahmad, Anza) | 77.430 | [Lisans](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation?tab=licence): Kur'an okuma ücretsiz kalır, dosya satılmaz, hatalar QUL'a bildirilir. 28 Aralık 2026'da alındı |
+
+Urducada her ayetin sonundaki ayet numarası çıkarıldı. 7 ayette (2:181, 2:275, 5:116, 29:56, 37:48, 38:3, 38:70) yanlış kelimenin altındaki
+anlamlar yerine kondu, 5:116'da "الہ" yazımı "اللہ" olarak düzeltildi.
+
+Kaynakta 37:130 ayetindeki "إِلْ يَاسِينَ" tek kelimedir, burada iki hücredir (ikincisi boş); bu yüzden sayı kaynaktakinden bir fazladır.
