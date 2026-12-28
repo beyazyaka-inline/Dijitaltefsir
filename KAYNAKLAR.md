@@ -78,12 +78,13 @@ Boş hücre, kaynağın o kelimeye ayrı bir anlam vermediğini gösterir (çoğ
 | id | Indonesian wbw translation, QuranWBW.com (Endonezce) | 77.430 | [QUL](https://qul.tarteel.ai/resources/translation/indonesian-wbw-translation); QuranWBW.com'un izniyle. 28 Aralık 2026'da alındı |
 | bn | Bengali wbw translation, QuranWBW.com (Bengalce) | 77.430 | [QUL](https://qul.tarteel.ai/resources/translation/bengali-wbw-translation); QuranWBW.com'un izniyle. 28 Aralık 2026'da alındı |
 
-Urducada her ayetin sonundaki ayet numarası çıkarıldı. 7 ayette (2:181, 2:275, 5:116, 29:56, 37:48, 38:3, 38:70) yanlış kelimenin altındaki
-anlamlar yerine kondu, 5:116'da "الہ" yazımı "اللہ" olarak düzeltildi. 7 ayette (4:40, 10:61, 20:72, 28:69, 44:19, 51:32, 57:20) yer
-değiştirmiş iki anlam düzeltildi. 25 kelimenin altında başka bir kelimenin anlamı veya bozuk yazım vardı; oraya anlam yazılmadı, boş bırakıldı.
+Urducada her ayetin sonundaki ayet numarası çıkarıldı. 9 ayette (2:181, 2:275, 5:116, 8:55, 27:12, 29:56, 37:48, 38:3, 38:70) yanlış kelimenin altındaki
+anlamlar yerine kondu. 5:116, 4:46 ve 4:63'te eksik veya bir önceki hücrede kalmış harf yerine yazıldı. 10 ayette (3:103, 4:40, 10:61, 20:72, 25:48, 28:69,
+31:22, 44:19, 51:32, 57:20) yer değiştirmiş iki anlam düzeltildi. 85 kelimenin altında başka bir kelimenin anlamı veya bozuk yazım vardı; oraya anlam yazılmadı, boş bırakıldı.
 
 İngilizce, Endonezce ve Bengalcede de ayet numaraları çıkarıldı, 3 ayette (2:181, 8:6, 13:37) kelime sırası uygulamadaki metne göre yazıldı.
-İngilizcede anlamı yanlış olan 2 kelime (4:48'de "مَا", 5:48'de "عَمَّا") boş bırakıldı. Endonezcede yer değiştirmiş 8 kelime yerine kondu, anlamı yanlış olan 51 kelime boş bırakıldı;
-Bengalcede yer değiştirmiş 6 kelime yerine kondu, 25 kelime boş bırakıldı. Hiçbir dilde yeni anlam yazılmadı.
+İngilizcede yer değiştirmiş 2 kelime (13:33) yerine kondu, anlamı yanlış olan 4 kelime (4:48'de "مَا", 5:48'de "عَمَّا", 38:45'te "وَيَعْقُوبَ", 70:28'de "رَبِّهِمْ") boş bırakıldı.
+Endonezcede yer değiştirmiş 8 kelime yerine kondu, anlamı yanlış olan 152 kelime boş bırakıldı; Bengalcede yer değiştirmiş 8 kelime yerine kondu, 58 kelime boş bırakıldı.
+Hiçbir dilde yeni anlam yazılmadı. Fransızca metin, şartı gereği hiç değiştirilmedi.
 
 Kaynakta 37:130 ayetindeki "إِلْ يَاسِينَ" tek kelimedir, burada iki hücredir (ikincisi boş); bu yüzden sayı kaynaktakinden bir fazladır.
