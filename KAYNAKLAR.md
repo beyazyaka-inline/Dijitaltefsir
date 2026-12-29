@@ -73,6 +73,7 @@ Boş hücre, kaynağın o kelimeye ayrı bir anlam vermediğini gösterir (çoğ
 | Dosya | Eser | Kelime | Alındığı kaynak ve şart |
 |---|---|---|---|
 | tr | Muhammed Hüseyin, kelime anlamlı Kur'an (Türkçe) | 77.430 | [kuranvemeal.com](https://kuranvemeal.com), "Geliştiriciler için Dosyalar" bölümü. 29 Aralık 2026'da alındı |
+| ar | الميسر في غريب القرآن الكريم, Kral Fehd Mushaf Basım Kompleksi (Arapça, yalnız açıklama isteyen kelimeler) | 77.430 (18.109'u açıklamalı) | [Kurumun geliştirici sayfası](https://qurancomplex.gov.sa/quran-developer-platform); kurum dosyayı uygulamaların içeriğinde kullanılması için verir. Word dosyasının SHA-256 özeti `8a7af5decb94ee465b77c0eded05e018c6bf813fc544455bd0faebfcc84a8cb2`. 29 Aralık 2026'da alındı |
 | fr | Dr. Usama Nonnenmacher (Fransızca) | 77.430 | github.com/DrUsamaN/CoranMot; değiştirmeden ve kaynak göstererek kullanılabilir. 28 Aralık 2026'da alındı |
 | ur | Urdu wbw translation, QUL (Tarteel, Inc. ve QUL'a katkıda bulunanlar; düzelti: Naveed Ahmad, Anza) | 77.430 | [Lisans](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation?tab=licence): Kur'an okuma ücretsiz kalır, dosya satılmaz, hatalar QUL'a bildirilir. 28 Aralık 2026'da alındı |
 | en | English word by word translation, Dr. Shehnaz Shaikh & Kausar Khatri (İngilizce) | 77.430 | [QUL](https://qul.tarteel.ai/resources/translation/english-word-by-word-translation); sahibinin izniyle. 28 Aralık 2026'da alındı |
@@ -92,3 +93,7 @@ verdiği anlam asıl kelimenin altındadır (ör. "مِن قَبْلِكَ": "se
 Hiçbir dilde yeni anlam yazılmadı. Fransızca metin, şartı gereği hiç değiştirilmedi.
 
 Kaynakta 37:130 ayetindeki "إِلْ يَاسِينَ" tek kelimedir, burada iki hücredir (ikincisi boş); bu yüzden sayı kaynaktakinden bir fazladır.
+
+Arapça dosya kelime meali değil, küçük bir sözlüktür: 5.091 ayette 11.384 sözün açıklaması vardır. Birkaç kelimelik sözün
+açıklaması kelimelerinin hepsine aynen yazılır. Kitaptaki dokuz yazım hatası (bitişik yazılmış "لا", iki kez yazılmış hareke, bir fazla çizgi)
+düzeltildi; bir ayet önceye yazılmış 30:50 açıklaması kendi ayetine kondu. Başka değişiklik yoktur.
