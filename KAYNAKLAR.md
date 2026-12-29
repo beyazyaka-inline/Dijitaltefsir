@@ -72,6 +72,7 @@ Boş hücre, kaynağın o kelimeye ayrı bir anlam vermediğini gösterir (çoğ
 
 | Dosya | Eser | Kelime | Alındığı kaynak ve şart |
 |---|---|---|---|
+| tr | Muhammed Hüseyin, kelime anlamlı Kur'an (Türkçe) | 77.430 | [kuranvemeal.com](https://kuranvemeal.com), "Geliştiriciler için Dosyalar" bölümü. 29 Aralık 2026'da alındı |
 | fr | Dr. Usama Nonnenmacher (Fransızca) | 77.430 | github.com/DrUsamaN/CoranMot; değiştirmeden ve kaynak göstererek kullanılabilir. 28 Aralık 2026'da alındı |
 | ur | Urdu wbw translation, QUL (Tarteel, Inc. ve QUL'a katkıda bulunanlar; düzelti: Naveed Ahmad, Anza) | 77.430 | [Lisans](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation?tab=licence): Kur'an okuma ücretsiz kalır, dosya satılmaz, hatalar QUL'a bildirilir. 28 Aralık 2026'da alındı |
 | en | English word by word translation, Dr. Shehnaz Shaikh & Kausar Khatri (İngilizce) | 77.430 | [QUL](https://qul.tarteel.ai/resources/translation/english-word-by-word-translation); sahibinin izniyle. 28 Aralık 2026'da alındı |
@@ -85,6 +86,9 @@ anlamlar yerine kondu. 5:116, 4:46 ve 4:63'te eksik veya bir önceki hücrede ka
 İngilizce, Endonezce ve Bengalcede de ayet numaraları çıkarıldı, 3 ayette (2:181, 8:6, 13:37) kelime sırası uygulamadaki metne göre yazıldı.
 İngilizcede yer değiştirmiş 2 kelime (13:33) yerine kondu, anlamı yanlış olan 4 kelime (4:48'de "مَا", 5:48'de "عَمَّا", 38:45'te "وَيَعْقُوبَ", 70:28'de "رَبِّهِمْ") boş bırakıldı.
 Endonezcede yer değiştirmiş 8 kelime yerine kondu, anlamı yanlış olan 152 kelime boş bırakıldı; Bengalcede yer değiştirmiş 8 kelime yerine kondu, 58 kelime boş bırakıldı.
+Türkçede kaynağın satır sonunda böldüğü kelimeler ("şüp-hesiz") birleştirildi, 79 kelimede harf veya boşluk hatası düzeltildi, anlamı yanlış görünen 17 kelime
+(2:143, 6:141 (iki kelime), 6:165, 7:167, 9:86, 10:26, 14:46, 15:79, 19:89, 20:97, 39:9, 40:3, 53:1, 53:6, 89:16, 96:17) boş bırakıldı. Kaynağın iki kelimeye birlikte
+verdiği anlam asıl kelimenin altındadır (ör. "مِن قَبْلِكَ": "senden önce" ikinci kelimede); bu yüzden 9.026 hücre boştur.
 Hiçbir dilde yeni anlam yazılmadı. Fransızca metin, şartı gereği hiç değiştirilmedi.
 
 Kaynakta 37:130 ayetindeki "إِلْ يَاسِينَ" tek kelimedir, burada iki hücredir (ikincisi boş); bu yüzden sayı kaynaktakinden bir fazladır.
